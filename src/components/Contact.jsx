@@ -1,7 +1,7 @@
 import react, { useState } from "react";
 import { Card, Row, Col, Image } from "react-bootstrap";
 import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
-import hoverEffect from "../style/hoverEffects.css";
+import "../style/hoverEffects.css";
 
 function Contact() {
     const [copied, setCopied] = useState(false);

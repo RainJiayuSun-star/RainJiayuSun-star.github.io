@@ -30,31 +30,19 @@ function Experience() {
                                         />
                                         </a>
                                     )}
-                                    <h2 className='titlecss'>{experience.title}</h2>
+                                <h2 className='titlecss'>{experience.title}</h2>
                                 </div>
                                 <a href={experience.companyLink} target='_blank' rel="noopener noreferrer" className='companyLinkcss'>
-                                    <h5>{experience.companyName}</h5>                            
+                                <h5 style={{ marginTop: '0.5rem' }}>{experience.companyName}</h5>                            
                                 </a>
-                                <p>{experience.duration}</p>
-                                <p>{experience.location}</p>
+                                <p><strong>{experience.duration}</strong></p>
+                                <p><strong>{experience.location}</strong></p>
                                 <div>
                                     {experience.description.map((point, i) => (
-                                        <li key={i}>{point}</li>
+                                        <li style={{marginLeft: '1rem'}} key={i}>{point}</li>
                                     ))}
                                 </div>
                             </Col>
-                            {/* <Col md={3} className="d-flex align-items-center justify-content-end">
-                            <img
-                                src="/rain_1.jpg"
-                                style={{
-                                width: '250px',
-                                height: '250px',
-                                objectFit: 'cover',
-                                borderRadius: '0.5rem'
-                                }}
-                                alt="Experience"
-                            />
-                            </Col> */}
                         </Row>
                     </Card>
                 </Row>

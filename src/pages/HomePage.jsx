@@ -1,8 +1,9 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import AboutMe from "../components/Aboutme";
+import AboutMe from "../components/AboutMe";
 import Experience from "../components/Experience";
 import Contact from "../components/Contact";
+import CSProjects from "../components/CSProjects";
 import "../style/HomePageStyle.css";
 
 export default function HomePage() {
@@ -41,6 +42,12 @@ export default function HomePage() {
           <hr className="my-custom-hr"/>
           <div>
             <Experience />
+          </div>
+          {/* Secsion 3: Projects */}
+          <h1 style={{ marginTop: "5rem" }}>Featured Projects</h1>
+          <hr className="my-custom-hr"/>
+          <div>
+            <CSProjects/>
           </div>
         </Col>
         <Contact />
