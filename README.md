@@ -10,6 +10,8 @@ framer-motion
 
 # Instructions
 npm install 
+npm install (all required packages)
+npm run dev
 
 # React + Vite
 

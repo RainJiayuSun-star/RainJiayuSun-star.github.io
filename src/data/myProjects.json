@@ -4,20 +4,27 @@
         "sub-title": "UW Madison CS566-Computer Vision Final Project",
         "web-page": "https://rainjiayusun-star.github.io/WallDesignerTool/",
         "source-link": "https://github.com/RainJiayuSun-star/WallDesignerTool",
-        "description": "description placeholder"
+        "overview": "Computer vision tool for realistic texture transfer onto indoor walls and floors while maintaining proper perspective. Compared three segmentation methods (Hough Transform, color clustering, Mask2Former) and found Mask2Former most accurate for planar surface identification. Applies perspective correction through homography and texture warping with realistic blending. Evaluated on ScanNet and Matterport3D datasets.",        
+        "description": "",
+        "slide-overview": "The project includes interactive demonstrations of texture mapping algorithms, perspective correction techniques, and real-time preview capabilities.",
+        "slide-link": "https://docs.google.com/presentation/d/1A0g1PoW2BX52o1NWgaaQkgQWC4I30Q48Z-LKR7w-czg/edit?usp=sharing"
     },
     {
         "title": "Cooler Map Reduce",
         "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 1",
         "web-page": "",
         "source-link": "https://github.com/the-snesler/cooler-MapReduce",
-        "description": "description placeholder"
+        "overview": "Simplified reimplementation of Google's MapReduce framework optimized for single-VM deployment using Docker. Built with Python and gRPC, the system consists of 1 coordinator and 4 worker containers processing distributed tasks. Implements map and reduce phases with optional combiner functions for local aggregation, demonstrating near-linear speedup with multiple workers and significant I/O reduction with combiners. Supports fault tolerance through task retry and worker health monitoring via heartbeats.",
+        "description": ""
     },
     {
-        "title": "Personal Website Development",
-        "sub-title": "",
-        "web-page": "https://rainjiayusun-star.github.io/",
-        "source-link": "https://github.com/RainJiayuSun-star/RainJiayuSun-star.github.io#",
-        "description": "description placeholder"
+        "title": "Real-time Weather Forecasting System (on-going)",
+        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 2",
+        "web-page": "",
+        "source-link": "https://github.com/RainJiayuSun-star/ultimateStreamandDistribute_kafka-spark-ray",
+        "overview": "Lambda Architecture-based real-time weather forecasting system integrating Kafka, Spark, and Ray for distributed stream processing and ML inference. Ingests real-time weather data from multiple stations, processes through Spark streaming with sliding window aggregations, and performs ML inference using Ray for 24-hour forecasting and anomaly detection. Demonstrates a general-purpose multi-distributed system architecture applicable to financial markets, IoT networks, e-commerce, and healthcare domains.",
+        "description": "The system consists of three layers: (1) Speed Layer: Kafka ingests raw weather data from Open-Meteo API every 15 seconds, Spark Streaming processes data with 5-minute sliding windows for feature aggregation, and Ray performs real-time ML inference. (2) Batch Layer: Ray training cluster processes historical data for model training. (3) Serving Layer: REST API serves predictions via Kafka consumers. The architecture deploys 14 Docker containers (Kafka broker, Spark master + 4 workers, Ray head + 4 workers, API) totaling 13.5 CPU cores and 35GB RAM. Features include fault-tolerant checkpointing, horizontal scaling capabilities, and parallel processing across 4 Kafka partitions. While implemented for weather forecasting, the same architecture pattern (Kafka → Spark → Ray → API) can be adapted for financial markets, IoT sensor networks, e-commerce recommendation systems, network security monitoring, and healthcare analytics by changing only data sources, feature engineering, and ML models.",
+        "slide-overview": "",
+        "slide-link": ""
     }
 ]
