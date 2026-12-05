@@ -1,7 +1,8 @@
 [
     {
         "title": "Soundfield",
-        "sub-title": "Google-Mentored Capstone Project (UW-Madison CS 620) · Software Engineer, Product Owner (Sep 2026 - Present)",
+        "sub-title": "Google-Mentored Capstone Project (UW-Madison CS 620) · Software Engineer, Product Owner",
+        "duration": "Sep 2026 - Present",
         "web-page": "https://soundfield.milo.page/",
         "source-link": "",
         "overview": "Music discovery and social connection platform. Visualizes artists and their listening-based relationships on an interactive map with genre/decade filtering, personalized taste centering, and Duet mode to compare tastes and find shared artists with friends.",
@@ -10,18 +11,10 @@
         "slide-link": ""
     },
     {
-        "title": "Enabling Perspective Texture Transfer",
-        "sub-title": "UW Madison CS566-Computer Vision Final Project",
-        "web-page": "https://rainjiayusun-star.github.io/WallDesignerTool/",
-        "source-link": "https://github.com/RainJiayuSun-star/WallDesignerTool",
-        "overview": "Computer vision tool for realistic texture transfer onto indoor walls and floors while maintaining proper perspective. Compared three segmentation methods (Hough Transform, color clustering, Mask2Former) and found Mask2Former most accurate for planar surface identification. Applies perspective correction through homography and texture warping with realistic blending. Evaluated on ScanNet and Matterport3D datasets.",
-        "description": "",
-        "slide-overview": "The project includes interactive demonstrations of texture mapping algorithms, perspective correction techniques, and real-time preview capabilities.",
-        "slide-link": "https://docs.google.com/presentation/d/1A0g1PoW2BX52o1NWgaaQkgQWC4I30Q48Z-LKR7w-czg/edit?usp=sharing"
-    },
-    {
         "title": "Real-Time Distributed Weather Analysis",
-        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 2 (Sep 2025 - Dec 2025)",
+        "category": "Big Data Systems project",
+        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 2",
+        "duration": "Sep 2025 - Dec 2025",
         "web-page": "",
         "source-link": "https://github.com/RainJiayuSun-star/ultimateStreamandDistribute_kafka-spark-ray",
         "overview": "Architected a Lambda Architecture-based streaming pipeline for concurrent NOAA/NWS feeds using Kafka, Spark Streaming, Ray, Docker, and Python; containerized the microservice ecosystem and implemented distributed, windowed forecast computation and ML inference.",
@@ -31,10 +24,23 @@
     },
     {
         "title": "Distributed MapReduce Implementation (Cooler MapReduce)",
-        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 1 (Sep 2025 - Dec 2025)",
+        "category": "Big Data Systems project",
+        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 1",
+        "duration": "Sep 2025 - Dec 2025",
         "web-page": "",
         "source-link": "https://github.com/the-snesler/cooler-MapReduce",
         "overview": "Designed a gRPC-based task-management architecture in Python and Docker consisting of 1 coordinator and 4 worker containers; implemented MapReduce with an in-memory combiner and benchmarked a 2.3x speedup at four map tasks on a 48 MB workload, with fault tolerance via task retry and worker heartbeats.",
         "description": ""
+    },
+    {
+        "title": "Enabling Perspective Texture Transfer",
+        "category": "Computer Vision project",
+        "sub-title": "UW Madison CS566-Computer Vision Final Project",
+        "web-page": "https://rainjiayusun-star.github.io/WallDesignerTool/",
+        "source-link": "https://github.com/RainJiayuSun-star/WallDesignerTool",
+        "overview": "Computer vision tool for realistic texture transfer onto indoor walls and floors while maintaining proper perspective. Compared three segmentation methods (Hough Transform, color clustering, Mask2Former) and found Mask2Former most accurate for planar surface identification. Applies perspective correction through homography and texture warping with realistic blending. Evaluated on ScanNet and Matterport3D datasets.",
+        "description": "",
+        "slide-overview": "The project includes interactive demonstrations of texture mapping algorithms, perspective correction techniques, and real-time preview capabilities.",
+        "slide-link": "https://docs.google.com/presentation/d/1A0g1PoW2BX52o1NWgaaQkgQWC4I30Q48Z-LKR7w-czg/edit?usp=sharing"
     }
 ]

@@ -1,65 +1,7 @@
-.custom-navbar {
-  background-color: #232b32 !important;
-}
-
-.brand-text {
-  font-size: 2rem;
-  font-weight: bold;
-  color: #fff !important;
-  font-family: 'Fira Mono', 'Consolas', monospace;
-  /* No need for margin-right with me-auto */
-}
-
-.nav-text {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: #fff !important;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-}
-
-@media (max-width: 991.98px) {
-  .brand-text {
-    font-size: 2rem;
-  }
-
-  .nav-item-spacing {
-    margin: 0.25rem 0 !important;
-  }
-}
-
-@media (max-width: 576px) {
-  .brand-text {
-    font-size: 1.4rem;
-  }
-}
-
-
-
-.nav-item-spacing {
-  color: #fff !important;
-  font-size: 1.2rem;
-  font-weight: 500;
-  margin: 0 1.5rem !important; /* Equal spacing around items */
-  padding: 0.5rem 0;
-  position: relative;
-}
-
-.nav-item-spacing:hover {
-  color: #4fc3f7 !important;
-}
-
-/* Optional: Add underline animation */
-.nav-item-spacing::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background: #4fc3f7;
-  transition: width 0.3s;
-}
-
-.nav-item-spacing:hover::after {
-  width: 100%;
-}
+.site-header { position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #d9dfe3; background: #fff; }
+.site-header-inner { max-width: 1100px; margin: auto; padding: 1.4rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.site-brand { font-family: Georgia, serif; font-size: 1.35rem; font-weight: 700; text-decoration: none; color: #263948; white-space: nowrap; }
+.site-header nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.7rem; }
+.site-header nav a { color: #364b5b; font-size: .9rem; text-decoration: none; }
+.site-header nav a:hover { text-decoration: underline; }
+@media (max-width: 600px) { .site-header-inner { padding: 1.1rem 1.2rem; align-items: flex-start; flex-direction: column; gap: .8rem; } .site-header nav { gap: .7rem 1.2rem; } }
