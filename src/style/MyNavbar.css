@@ -4,4 +4,12 @@
 .site-header nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.7rem; }
 .site-header nav a { color: #364b5b; font-size: .9rem; text-decoration: none; }
 .site-header nav a:hover { text-decoration: underline; }
-@media (max-width: 600px) { .site-header-inner { padding: 1.1rem 1.2rem; align-items: flex-start; flex-direction: column; gap: .8rem; } .site-header nav { gap: .7rem 1.2rem; } }
+.menu-toggle { display: none; }
+@media (max-width: 600px) {
+  .site-header-inner { padding: 1rem 1.2rem; }
+  .menu-toggle { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: #263948; font-size: 1.35rem; line-height: 1; cursor: pointer; }
+  .menu-toggle:focus-visible { outline: 2px solid #365b78; outline-offset: 4px; }
+  .site-header nav { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: .5rem 1.2rem 1rem; background: #fff; border-bottom: 1px solid #d9dfe3; flex-direction: column; align-items: stretch; gap: 0; }
+  .site-header nav.menu-open { display: flex; }
+  .site-header nav a { padding: .7rem 0; }
+}

@@ -6,4 +6,4 @@ a { color: #365b78; text-decoration-thickness: 1px; text-underline-offset: 3px; 
 a:hover { color: #203f58; }
 a:focus-visible, summary:focus-visible { outline: 2px solid #365b78; outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media (max-width: 600px) { html { scroll-padding-top: 9rem; } }
+@media (max-width: 600px) { html { scroll-padding-top: 5rem; } }
