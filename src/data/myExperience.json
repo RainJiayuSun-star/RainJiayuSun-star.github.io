@@ -5,6 +5,8 @@
         "duration": "Aug 2026 - Present",
         "companyName": "Advanced Systems Laboratory (ADSL), Department of Computer Science",
         "companyLink": "https://research.cs.wisc.edu/adsl/",
+        "imgLink": "https://www.cs.wisc.edu/",
+        "pic_addr": "/uw-crest.png",
         "description": [
             "Investigated the performance and cryptographic overhead of Commonware's production-level Quick Merkle Database (QMDB), an authenticated append-only state store, decoupling inclusion and exclusion costs from base log integrity across both synthetic microbenchmarks and a realistic Avalanche P-Chain EVM workload.",
             "Designed a controlled A/B benchmarking suite with B-Tree-indexed control variants and stage-level latency breakdown, isolating state-authentication overhead across indexing, scattered journal reads, floor compaction, Merkle hashing, and bitmap grafting.",

@@ -17,9 +17,13 @@
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 991.98px) {
   .brand-text {
     font-size: 2rem;
+  }
+
+  .nav-item-spacing {
+    margin: 0.25rem 0 !important;
   }
 }
 

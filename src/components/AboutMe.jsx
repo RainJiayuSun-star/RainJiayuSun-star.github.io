@@ -42,18 +42,18 @@ function AboutMe() {
   //const [activeTab, setActiveTab] = useState('languages');
 
   const tabContent = {
-    languages: ['Java', 'Python', 'C', 'Javascript', 'SQL'],
-    tools: ['Docker', 'MySQL', 'Google Cloud'],
-    frameworks: ['React', "Node.js", "Next.js"]
+    languages: ['Python', 'C', 'C++', 'Rust', 'Java', 'JavaScript', 'SQL', 'R'],
+    frameworks: ['PyTorch', 'React', 'Node.js', 'OpenCV', 'SimpleITK', 'Pandas', 'NumPy', 'Scikit-learn'],
+    tools: ['Apache Spark', 'Kafka', 'Ray', 'gRPC', 'PostgreSQL', 'Supabase', 'SQLite', 'Docker', 'Linux', 'Git']
   };
 
   function showTabs(){
     return (
       <Tabs>
         <TabList>
-          <Tab>Language</Tab>
-          <Tab>Tools</Tab>
-          <Tab>Frameworks</Tab>
+          <Tab>Languages</Tab>
+          <Tab>Frameworks & ML</Tab>
+          <Tab>Systems & Data</Tab>
         </TabList>
         
         <div style={{ minHeight: "120px" }}>
@@ -67,16 +67,16 @@ function AboutMe() {
 
         <TabPanel>
           <div>
-            {tabContent.tools.map((skill, index) => (
-              <div className="skill-item" key={`tool-${index}`}>{skill}</div>
+            {tabContent.frameworks.map((skill, index) => (
+              <div className="skill-item" key={`framework-${index}`}>{skill}</div>
             ))}
           </div>
         </TabPanel>
 
         <TabPanel>
           <div>
-            {tabContent.frameworks.map((skill, index) => (
-              <div className="skill-item" key={`framework-${index}`}>{skill}</div>
+            {tabContent.tools.map((skill, index) => (
+              <div className="skill-item" key={`tool-${index}`}>{skill}</div>
             ))}
           </div>
         </TabPanel>
@@ -88,51 +88,41 @@ function AboutMe() {
   return (
     <div>
       {/* section 1: image + intro */}
-      <div style={{
-        display:"flex",
-        //alignItems: "center",
-        alignItems: "flex-start",
-        gap: "4rem",
-        position: "relative"
-      }}>
-        {/* left side */}
-        <div style={{flexShrink: 0}}>
+      <Row className="g-4 g-lg-5 align-items-start">
+        {/* left side (top on narrow screens) */}
+        <Col xs={12} md={5}>
           <img 
-            src="/rain_1.jpg" // Replace with your image path
+            src="/rain_1.jpg"
+            alt="Jiayu (Rain) Sun"
             style={{
-              width: '450px',
-              height: '450px',
+              width: '100%',
+              maxWidth: '450px',
+              aspectRatio: '1 / 1',
               objectFit: 'cover',
               borderRadius: '0.5rem',
-              //border: '3px solid #f8f9fa',
-              //boxShadow: '0 4px 8px rgba(0,0,0,0.1)'
             }}
           />
-        </div> 
+        </Col>
 
-        {/* right side */}
-        <div style={{
-          display: "flex",
-          flexDirection: "column",
-          width: "100%"
-        }}>
+        {/* right side (below image on narrow screens) */}
+        <Col xs={12} md={7}>
           <div style={{
             marginBottom: "2rem"}}>
             <h1 style={{ marginTop: 0}}>Jiayu (Rain) Sun</h1>
             <h3 style={{
               fontWeight: 700,
-              fontSize: '1.2 rem',
+              fontSize: '1.2rem',
               lineHeight: 1.1,
               marginTop: "1.5rem",
               marginBottom: "1.5rem",
               color: "#1d2e3b"
-            }}>3rd year Computer Science major @UW-Madison</h3>
+            }}>Undergrad CS @UW-Madison</h3>
             <p>{myProfile.Me}</p>
             <p>{myProfile.More}</p>
             {showTabs()}
           </div>
-        </div>
-      </div>
+        </Col>
+      </Row>
       {/* section 2: experience + education */}
       <div><p></p></div>
     </div>
