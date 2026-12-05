@@ -1,30 +1,47 @@
 [
     {
-        "title": "Data Science Intern",
+        "title": "Undergraduate Research Assistant",
         "location": "Madison, WI",
-        "duration": "May 2025 - Present",
-        "companyName": "Epistemic Analytics Lab",
+        "duration": "Aug 2026 - Present",
+        "companyName": "Advanced Systems Laboratory (ADSL), Department of Computer Science",
+        "companyLink": "https://research.cs.wisc.edu/adsl/",
+        "description": [
+            "Investigated the performance and cryptographic overhead of Commonware's production-level Quick Merkle Database (QMDB), an authenticated append-only state store, decoupling inclusion and exclusion costs from base log integrity across both synthetic microbenchmarks and a realistic Avalanche P-Chain EVM workload.",
+            "Designed a controlled A/B benchmarking suite with B-Tree-indexed control variants and stage-level latency breakdown, isolating state-authentication overhead across indexing, scattered journal reads, floor compaction, Merkle hashing, and bitmap grafting.",
+            "Evaluated workloads across index configuration, access locality, state churn, concurrency, and database scale using snapshot-isolated runs, measuring latency, throughput, CPU utilization, IOPS, and verification cost to identify storage and caching bottlenecks, as well as optimization opportunities."
+        ],
+        "id": "experience-adsl"
+    },
+    {
+        "title": "Data Science and Software Engineering Intern",
+        "location": "Madison, WI",
+        "duration": "May 2025 - Aug 2026",
+        "companyName": "Epistemic Analytics Lab, Wisconsin Center for Education Research",
         "companyLink": "https://www.epistemicanalytics.org/",
         "imgLink": "https://wcer.wisc.edu/",
         "pic_addr": "/wcer.jpg",
         "description": [
-            "Applied Epistemic Network Analysis (ENA) to model and quantify collaborative discourse patterns across large-scale educational datasets.",
-            "Designed and implemented Python-based data pipelines for cleaning, transforming, and integrating qualitative and quantitative data sources.",
-            "Developed interactive data visualizations to communicate findings on equity, participation, and role distribution within cross-institutional teams.",
-            "Performed statistical modeling and graph-based network analysis to identify drivers of effective team communication and collaboration.",
-            "Collaborated with faculty researchers to translate analytical results into actionable recommendations for improving team structures and processes."        ],
+            "Built interactive mapping and manipulation features for Epistemic Network Analysis web application (AngularJS) for Ordered Network Analysis model, reducing model configuration time from hours to minutes.",
+            "Engineered automated Python/R ETL pipelines to segment raw text data and classify themes across 5+ studies.",
+            "Validated automated results against human-coded ground truth using Cohen's Kappa, precision, and recall, ensuring statistical rigor for collaborating researchers' downstream analysis.",
+            "Trained and worked with 6+ researchers across political science, medicine, and education on the ENA/rENA toolset and authored a written onboarding tutorial, delivering actionable insights to policymakers."
+        ],
         "id": "experience1"
     },
     {
-        "title": "Undergraduate Research Assistant",
+        "title": "Undergraduate Research Intern",
         "location": "Madison, WI",
-        "duration": "September 2024 - Present",
-        "companyName": "Integrated Diagnostics and Analytics (IDiA) Laboratory for Precision Medicine",
+        "duration": "Sep 2024 - Present",
+        "companyName": "IDIA Laboratory for Precision Medicine, Wisconsin Center for Precision Medicine",
         "companyLink": "https://idia.labs.wisc.edu/",
         "imgLink": "https://www.med.wisc.edu/",
         "pic_addr": "/smph.png",
         "description": [
-            "developing ai model that automatically recognize the brain tumor (glioma) using Swin-Transformer architecture"
+            "Trained a Swin-UNETR 3D segmentation model on ~400 postoperative glioma MRI scans (PyTorch, 5-fold cross-validation, 4x NVIDIA L40S GPUs), achieving 85% Dice score across tumor subregions - the lab's top performing model for this cohort.",
+            "Built a high-throughput, fault-tolerant preprocessing CLI (YAML, SimpleITK, HD-BET, nnU-Net) unifying multi-modal MRI pipelines, scaling N4 bias-field correction across 32 workers (4 threads each), delivering a 15x-30x speedup under shared server load with strict thread-allocation controls and resumable retries to preserve clinical image fidelity.",
+            "Developed nnU-Net-based brain metastases segmentation on UCSF BRaTS data; conducted comparative loss-function and sampling experiments (Focal Tversky and ccDiceCE loss, DA5 augmentation, foreground oversampling) to improve small-lesion segmentation, achieving 0.85/0.70 Dice (tumor core/edema) for clinical deployment.",
+            "Led an ongoing longitudinal brain metastases segmentation project, including foundation model benchmarking and automated inference pipelines.",
+            "Presented research findings at the UW-Madison Undergraduate Research Symposium."
         ],
         "id": "experience2"
     }

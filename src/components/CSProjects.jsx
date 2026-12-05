@@ -45,9 +45,13 @@ function CSProjects() {
                         >
                             <Row>
                                 <Col md={9}>
-                                    <a href={project['source-link']} target='_blank' rel="noopener noreferrer" className='companyLinkcss'>
-                                    <h3><strong>{project.title}</strong></h3>                            
-                                    </a>
+                                    {project['source-link'] && project['source-link'].trim() !== '' ? (
+                                        <a href={project['source-link']} target='_blank' rel="noopener noreferrer" className='companyLinkcss'>
+                                            <h3><strong>{project.title}</strong></h3>
+                                        </a>
+                                    ) : (
+                                        <h3 className='titlecss'><strong>{project.title}</strong></h3>
+                                    )}
                                     {project['sub-title'] && project['sub-title'].trim() !== '' && (
                                         <h5>{project['sub-title']}</h5>
                                     )}

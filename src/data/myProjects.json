@@ -1,30 +1,40 @@
 [
     {
+        "title": "Soundfield",
+        "sub-title": "Google-Mentored Capstone Project (UW-Madison CS 620) · Software Engineer, Product Owner (Sep 2026 - Present)",
+        "web-page": "https://soundfield.milo.page/",
+        "source-link": "",
+        "overview": "Music discovery and social connection platform. Visualizes artists and their listening-based relationships on an interactive map with genre/decade filtering, personalized taste centering, and Duet mode to compare tastes and find shared artists with friends.",
+        "description": "Led a six-person team using Agile development methodology and weekly Google mentor reviews to prioritize user-facing features and data-pipeline requirements for explainable, shareable music discovery. Engineered PostgreSQL/RLS account and privacy controls, race-safe browser session handling, and a REPEATABLE READ static-map export pipeline (Node.js) backed by automated tests.",
+        "slide-overview": "",
+        "slide-link": ""
+    },
+    {
         "title": "Enabling Perspective Texture Transfer",
         "sub-title": "UW Madison CS566-Computer Vision Final Project",
         "web-page": "https://rainjiayusun-star.github.io/WallDesignerTool/",
         "source-link": "https://github.com/RainJiayuSun-star/WallDesignerTool",
-        "overview": "Computer vision tool for realistic texture transfer onto indoor walls and floors while maintaining proper perspective. Compared three segmentation methods (Hough Transform, color clustering, Mask2Former) and found Mask2Former most accurate for planar surface identification. Applies perspective correction through homography and texture warping with realistic blending. Evaluated on ScanNet and Matterport3D datasets.",        
+        "overview": "Computer vision tool for realistic texture transfer onto indoor walls and floors while maintaining proper perspective. Compared three segmentation methods (Hough Transform, color clustering, Mask2Former) and found Mask2Former most accurate for planar surface identification. Applies perspective correction through homography and texture warping with realistic blending. Evaluated on ScanNet and Matterport3D datasets.",
         "description": "",
         "slide-overview": "The project includes interactive demonstrations of texture mapping algorithms, perspective correction techniques, and real-time preview capabilities.",
         "slide-link": "https://docs.google.com/presentation/d/1A0g1PoW2BX52o1NWgaaQkgQWC4I30Q48Z-LKR7w-czg/edit?usp=sharing"
     },
     {
-        "title": "Cooler Map Reduce",
-        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 1",
-        "web-page": "",
-        "source-link": "https://github.com/the-snesler/cooler-MapReduce",
-        "overview": "Simplified reimplementation of Google's MapReduce framework optimized for single-VM deployment using Docker. Built with Python and gRPC, the system consists of 1 coordinator and 4 worker containers processing distributed tasks. Implements map and reduce phases with optional combiner functions for local aggregation, demonstrating near-linear speedup with multiple workers and significant I/O reduction with combiners. Supports fault tolerance through task retry and worker health monitoring via heartbeats.",
-        "description": ""
-    },
-    {
-        "title": "Real-time Weather Forecasting System (on-going)",
-        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 2",
+        "title": "Real-Time Distributed Weather Analysis",
+        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 2 (Sep 2025 - Dec 2025)",
         "web-page": "",
         "source-link": "https://github.com/RainJiayuSun-star/ultimateStreamandDistribute_kafka-spark-ray",
-        "overview": "Lambda Architecture-based real-time weather forecasting system integrating Kafka, Spark, and Ray for distributed stream processing and ML inference. Ingests real-time weather data from multiple stations, processes through Spark streaming with sliding window aggregations, and performs ML inference using Ray for 24-hour forecasting and anomaly detection. Demonstrates a general-purpose multi-distributed system architecture applicable to financial markets, IoT networks, e-commerce, and healthcare domains.",
-        "description": "The system consists of three layers: (1) Speed Layer: Kafka ingests raw weather data from Open-Meteo API every 15 seconds, Spark Streaming processes data with 5-minute sliding windows for feature aggregation, and Ray performs real-time ML inference. (2) Batch Layer: Ray training cluster processes historical data for model training. (3) Serving Layer: REST API serves predictions via Kafka consumers. The architecture deploys 14 Docker containers (Kafka broker, Spark master + 4 workers, Ray head + 4 workers, API) totaling 13.5 CPU cores and 35GB RAM. Features include fault-tolerant checkpointing, horizontal scaling capabilities, and parallel processing across 4 Kafka partitions. While implemented for weather forecasting, the same architecture pattern (Kafka → Spark → Ray → API) can be adapted for financial markets, IoT sensor networks, e-commerce recommendation systems, network security monitoring, and healthcare analytics by changing only data sources, feature engineering, and ML models.",
+        "overview": "Architected a Lambda Architecture-based streaming pipeline for concurrent NOAA/NWS feeds using Kafka, Spark Streaming, Ray, Docker, and Python; containerized the microservice ecosystem and implemented distributed, windowed forecast computation and ML inference.",
+        "description": "The system consists of three layers: (1) Speed Layer: Kafka ingests raw weather data from Open-Meteo API every 15 seconds, Spark Streaming processes data with 5-minute sliding windows for feature aggregation, and Ray performs real-time ML inference. (2) Batch Layer: Ray training cluster processes historical data for model training. (3) Serving Layer: REST API serves predictions via Kafka consumers. The architecture deploys 14 Docker containers (Kafka broker, Spark master + 4 workers, Ray head + 4 workers, API) totaling 13.5 CPU cores and 35GB RAM. Features include fault-tolerant checkpointing, horizontal scaling capabilities, and parallel processing across 4 Kafka partitions.",
         "slide-overview": "",
         "slide-link": ""
+    },
+    {
+        "title": "Distributed MapReduce Implementation (Cooler MapReduce)",
+        "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 1 (Sep 2025 - Dec 2025)",
+        "web-page": "",
+        "source-link": "https://github.com/the-snesler/cooler-MapReduce",
+        "overview": "Designed a gRPC-based task-management architecture in Python and Docker consisting of 1 coordinator and 4 worker containers; implemented MapReduce with an in-memory combiner and benchmarked a 2.3x speedup at four map tasks on a 48 MB workload, with fault tolerance via task retry and worker heartbeats.",
+        "description": ""
     }
 ]
