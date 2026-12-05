@@ -1,27 +1,49 @@
-# Requirements
-Required packages:
-react-router-dom
-react-tabs
-react-icons
+# Rain Sun — Personal Portfolio
 
-bootstrap, react-bootstrap
+Personal portfolio website for Jiayu (Rain) Sun, built with React and Vite.
 
-framer-motion
+## Requirements
 
-# Instructions
-npm install 
-npm install (all required packages)
-npm run dev
+- **Node.js** (LTS recommended) and **npm**
 
-# React + Vite
+All project dependencies are defined in `package.json` and installed automatically with `npm install`:
+- **Core**: `react` (`^19.1.1`), `react-dom` (`^19.1.1`), `react-router-dom` (`^7.12.0`)
+- **UI & Styling**: `bootstrap` (`^5.3.7`), `react-bootstrap` (`^2.10.10`), `react-tabs` (`^6.1.0`), `react-icons` (`^5.5.0`)
+- **Animation**: `framer-motion` (`^12.23.12`) *(installed in `package.json`, currently unused)*
+- **Tooling**: `vite` (`^7.1.0`), `eslint` (`^9.32.0`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Getting Started
 
-Currently, two official plugins are available:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/RainJiayuSun-star/RainJiayuSun-star.github.io.git
+   cd RainJiayuSun-star.github.io
+   ```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-## Expanding the ESLint configuration
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+   The app will be served at `http://localhost:5173` (note: `vite.config.js` sets `strictPort: true`, so port `5173` must be free).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server with HMR |
+| `npm run build` | Build the production bundle into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint across all `.js` and `.jsx` files |
+
+## Project Structure
+
+- `src/pages/` — Page-level views (`HomePage`, `CSProjectsPage`, `PhotographyProjectsPage`, `NotFoundPage`)
+- `src/components/` — Reusable sections (`MyNavbar`, `AboutMe`, `Experience`, `CSProjects`, `Contact`)
+- `src/data/` — JSON data files (`myProfile.json`, `myExperience.json`, `myProjects.json`)
+- `src/style/` — Custom CSS stylesheets
+- `public/` — Static assets (images and icons)
