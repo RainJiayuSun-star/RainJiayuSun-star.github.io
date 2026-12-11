@@ -11,6 +11,15 @@
         "slide-link": ""
     },
     {
+        "title": "Badger-Scribe: Historical Document OCR",
+        "category": "Machine Learning project",
+        "sub-title": "UW-Madison Machine Learning Marathon · Team Bücherwurm",
+        "web-page": "https://www.kaggle.com/competitions/badger-scribe",
+        "source-link": "https://github.com/RainJiayuSun-star/badger-scribe-bucherwurm",
+        "overview": "Developed and evaluated OCR pipelines to help UW-Madison Archives transcribe historical documents, benchmarking vision-language models and fine-tuning with LoRA. Our team's best submission achieved a 0.115 public character error rate.",
+        "description": "Built a reproducible benchmarking framework for comparing models and inference configurations, and investigated fine-tuning and language-specific approaches to improve transcription quality."
+    },
+    {
         "title": "Real-Time Distributed Weather Analysis",
         "category": "Big Data Systems project",
         "sub-title": "UW Madison CS544-Intro to Big Data Systems Honors Project 2",
